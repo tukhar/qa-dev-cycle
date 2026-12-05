@@ -1,0 +1,13 @@
+{
+  "name": "qa-dev-cycle",
+  "owner": {
+    "name": "tukhar"
+  },
+  "plugins": [
+    {
+      "name": "qa-dev-cycle",
+      "source": "./",
+      "description": "Run a simulated QA/developer cycle on a feature before real QA sees it."
+    }
+  ]
+}

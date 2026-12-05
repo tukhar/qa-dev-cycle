@@ -1,0 +1,11 @@
+{
+  "name": "qa-dev-cycle",
+  "version": "0.1.0",
+  "description": "Run a simulated QA/developer cycle on a feature before real QA sees it: QA subagents file virtual tickets, a triage agent judges them, developer agents fix them, and QA re-tests, tracked on a live board page.",
+  "author": {
+    "name": "tukhar"
+  },
+  "repository": "https://github.com/tukhar/qa-dev-cycle",
+  "license": "MIT",
+  "keywords": ["qa", "testing", "subagents", "code-review", "workflow"]
+}
